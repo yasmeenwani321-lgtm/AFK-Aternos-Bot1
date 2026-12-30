@@ -6,10 +6,10 @@
     "type": "offline"
   },
   "server": {
-    "ip": HeroSMP-HRL.aternos.me",
-    "port": 50433
+    "ip": etherealsmpz.aternos.me",
+    "port": 47714
   
-    "version": 1.21.11
+    "version": 26.3
     ,
     "try-creative": false
   },
@@ -44,7 +44,7 @@
     "max-reconnect-delay": 120000
   },
   "movement": {
-    "enabled": false,
+    "enabled": true,
     "circle-walk": {
       "enabled": false,
       "radius": 4,
