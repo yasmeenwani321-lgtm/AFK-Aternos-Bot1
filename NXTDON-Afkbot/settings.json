@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
+    "ip": "etherealsmpz.aternos.me",
+    "port": 47714,
     "version": "",
     "try-creative": false
   },
@@ -42,7 +42,7 @@
     "max-reconnect-delay": 120000
   },
   "movement": {
-    "enabled": false,
+    "enabled": true,
     "circle-walk": {
       "enabled": false,
       "radius": 4,
